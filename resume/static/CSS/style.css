@@ -1,0 +1,179 @@
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    max-width: 100vw;
+}
+.navbar-nav .nav-link:hover{
+    font-weight: bold;
+    color: rgb(4, 8, 250);
+}
+
+.navbar-nav .nav-link:hover{
+    font-size: 20px;
+}
+
+.navbar-brand{
+    font-size: 25px;
+}
+
+.navbar-dark{
+    background-color: #05fc2e;
+}
+
+.circular-imag-container{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 0px solid #fafcfd;
+
+}
+
+.name{
+    color: darkblue;
+}
+.title{
+    color: blueviolet;
+}
+
+.overlay{
+    border: rgba(0,0,0,0,4);
+    padding: 50px;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    }
+    h1{
+        font-size: 3em;
+        color: rgb(144, 252, 3);
+      
+    }
+    p{
+        font-size: 1.2em;
+        color: black;
+    }
+    .btn-explorer{
+        background-color: #fbc02d;
+        color: #000;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    @media(max-width: 768px){
+        h1{
+            font-size: 2em;
+        }
+        p{
+            font-size: 1em;
+        }
+    }
+
+    .a-propos-section {
+  background-color: #f5f5f5;
+  padding: 60px 20px;
+}
+.a-propos-section h2 {
+  color:black;
+}
+.a-propos-section p {
+  font-size: 1.1rem;
+  color: black;
+}
+
+img {
+    border-radius: 10px;
+}
+
+.container {
+    overflow: hidden;
+}
+
+h1, h2 {
+    color: #0d6efd;
+}
+p {
+    color: #333333;
+    font-size: 1.1rem;
+}
+ 
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #eef2f3;
+        }
+
+        .section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hotel-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .card {
+            background: #fff;
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-top: 0;
+            color: #005599;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .hotel-list {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden; /* cache tout dépassement à droite */
+    }
+    html body {
+        height: auto;
+        min-height: 100vh;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    

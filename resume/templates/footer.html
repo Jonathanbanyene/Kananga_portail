@@ -1,0 +1,71 @@
+<footer class="bg-dark text-white pt-4 mt-auto">
+  <div class="container text-center text-md-start">
+    <div class="row">
+
+      <!-- Logo -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold text-uppercase mb-3">
+          <i class="bi bi-geo-alt-fill text-danger me-1"></i> Ville de Kananga
+        </h5>
+        <p class="small">Portail officiel du Kasaï Central : culture, tourisme, économie, actualités.</p>
+      </div>
+
+      <!-- Liens rapides -->
+      <div class="col-md-4 mb-3">
+        <h6 class="text-uppercase mb-3">Navigation</h6>
+        <ul class="list-unstyled small">
+          <li><a href="/" class="text-white text-decoration-none">Accueil</a></li>
+          <li><a href="{% url 'a-propos' %}" class="text-white text-decoration-none">À-propos</a></li>
+          <li><a href="{% url 'lieux' %}" class="text-white text-decoration-none">Lieux à visiter</a></li>
+          <li><a href="{% url 'actualites_index' %}" class="text-white text-decoration-none">Actualités</a></li>
+          <li><a href="{% url 'contact' %}" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="col-md-4 mb-3">
+        <h6 class="text-uppercase mb-3">Suivez-nous</h6>
+        <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/243993665874" target="_blank" class="text-success fs-4" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+
+          <!-- Facebook -->
+          <a href="https://facebook.com/Jonathanbanyenelior" target="_blank" class="text-primary fs-4" title="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+
+                    <!-- GitHub -->
+          <a href="https://github.com/Jonathanbanyene" target="_blank" class="text-white fs-4" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+
+          <!-- YouTube -->
+          <a href="https://youtube.com/@jonathanbanyenelior?si=PBRpYTWu6OllQIyl" target="_blank" class="text-danger fs-4" title="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <!-- Twitter -->
+          <a href="https://x.com/Jonathanbanyene?s=09" target="_blank" class="text-info fs-4" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:djobanyene@gmail.com" class="text-warning fs-4" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary my-3">
+
+    <div class="text-center small">
+      &copy; {% now "Y" %} Ville de Kananga. Tous droits réservés. | Développé par Banyene.W Jonathan
+    </div>
+  </div>
+</footer>

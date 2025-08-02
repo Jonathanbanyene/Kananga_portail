@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content1 %}
+<div class="container my-5">
+  <h1 class="text-center mb-4">Galerie Kananga</h1>
+  <div class="row">
+    {% for img in images %}
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm h-100">
+        <img src="{{ img.image.url }}" class="card-img-top" alt="{{ img.titre }}">
+        <div class="card-body text-center">
+          <h5 class="card-title">{{ img.titre }}</h5>
+          <a href="{{ img.image.url }}" download class="btn btn-sm btn-outline-primary mt-2">
+            Télécharger <i class="fas fa-download"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content1 %}
+<section class="hero d-flex align-items-center justify-content-center text-white text-center" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('{% static 'images/kk.jpg' %}') center center / cover no-repeat; height: 100vh;">
+  <div class="container">
+    <div class="p-5 bg-dark bg-opacity-75 rounded-4 shadow-lg">
+      <i class="fas fa-globe-africa fa-4x text-warning mb-3 animate_animated animate_fadeInDown"></i>
+      <h1 class="display-4 fw-bold text-white animate_animated animate_fadeInDown">
+        Bienvenue sur le site officiel de Kananga
+      </h1>
+      <p class="lead mt-3 text-white animate_animated animate_fadeInUp">
+        Explorez le cœur vibrant du Kasaï-Central : culture, histoire, nature et innovation.
+      </p>
+      <a href="#sections" class="btn btn-outline-light btn-lg mt-4 text-white animate_animated animate_zoomIn">
+        <i class="fas fa-compass me-2"></i> Explorer
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTIONS APERCUS AVEC CARTES -->
+<section id="sections" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Découvrir Kananga</h2>
+    
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+      <!-- À-PROPOS -->
+      <div class="col">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-city fa-3x text-primary mb-3"></i>
+          <h5 class="card-title">À propos</h5>
+          <p class="card-text">Kananga, une ville riche en culture et traditions. Découvrez son identité unique.</p>
+          <a href="{% url 'a-propos' %}" class="btn btn-outline-primary">Voir plus</a>
+        </div>
+      </div>
+
+      <!-- LIEUX -->
+      <div class="col">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-map-marked-alt fa-3x text-success mb-3"></i>
+          <h5 class="card-title">Lieux à visiter</h5>
+          <p class="card-text">Explorez des lieux emblématiques : monuments, sites naturels et culturels.</p>
+          <a href="{% url 'lieux' %}" class="btn btn-outline-success">Voir plus</a>
+        </div>
+      </div>
+
+      <!-- HÉBERGEMENT -->
+      <div class="col">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-hotel fa-3x text-dark mb-3"></i>
+          <h5 class="card-title">Hébergements</h5>
+          <p class="card-text">Trouvez un logement confortable : hôtels, auberges, chambres d’hôtes.</p>
+          <a href="{% url 'hebergement' %}" class="btn btn-outline-dark">Voir plus</a>
+        </div>
+      </div>
+
+      <!-- CULTURE -->
+      <div class="col">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-drum fa-3x text-warning mb-3"></i>
+          <h5 class="card-title">Culture & Histoire</h5>
+          <p class="card-text">Imprégnez-vous de l'histoire de Kananga, terre des Luba, berceau du patrimoine kasaïen.</p>
+          <a href="{% url 'culture' %}" class="btn btn-outline-warning">Voir plus</a>
+        </div>
+      </div>
+
+      <!-- ACTUALITÉS -->
+      <div class="col">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-newspaper fa-3x text-info mb-3"></i>
+          <h5 class="card-title">Actualités</h5>
+          <p class="card-text">Tenez-vous informé des événements locaux et des projets de la ville.</p>
+          <a href="{% url 'actualites_index' %}" class="btn btn-outline-info">Voir plus</a>
+        </div>
+      </div>
+
+      <!-- GALERIE -->
+      <div class="col">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-images fa-3x text-secondary mb-3"></i>
+          <h5 class="card-title">Galerie</h5>
+          <p class="card-text">Découvrez Kananga en images : paysages, fêtes, vie quotidienne.</p>
+          <a href="{% url 'galerie' %}" class="btn btn-outline-secondary">Voir plus</a>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col mx-auto">
+        <div class="card h-100 shadow-sm text-center p-4">
+          <i class="fas fa-envelope fa-3x text-danger mb-3"></i>
+          <h5 class="card-title">Contact</h5>
+          <p class="card-text">Une question ? Besoin d’aide ? Écrivez-nous dès maintenant.</p>
+          <a href="{% url 'contact' %}" class="btn btn-outline-danger">Nous contacter</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content1 %}
+<div class="container my-5">
+  <h1 class="text-center mb-4">Contactez-nous</h1>
+
+  {% if messages %}
+    {% for message in messages %}
+      <div class="alert {% if message.tags == 'success' %}alert-success{% else %}alert-danger{% endif %}">
+        {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+
+  <form method="POST">
+    {% csrf_token %}
+    <div class="mb-3">
+      <label for="nom" class="form-label">Nom</label>
+      <input type="text" class="form-control" name="nom" required>
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" name="email" required>
+    </div>
+    <div class="mb-3">
+      <label for="sujet" class="form-label">Sujet</label>
+      <input type="text" class="form-control" name="sujet" required>
+    </div>
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" name="message" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Envoyer</button>
+  </form>
+
+  <!-- Réseaux sociaux sous le formulaire -->
+  <div class="text-center mt-5">
+    <h5>Suivez-nous ou contactez-nous via :</h5>
+    <div class="d-flex justify-content-center gap-4 mt-3">
+      <!-- WhatsApp -->
+      <a href="https://wa.me/243993665874" target="_blank" class="text-success fs-3" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <!-- Facebook -->
+      <a href="https://facebook.com/Jonathanbanyenelior" target="_blank" class="text-primary fs-3" title="Facebook">
+        <i class="fab fa-facebook"></i>
+      </a>
+          <!-- GitHub -->
+          <a href="https://github.com/Jonathanbanyene" target="_blank" class="text-dark fs-4" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+
+          <!-- YouTube -->
+          <a href="https://youtube.com/@jonathanbanyenelior?si=PBRpYTWu6OllQIyl" target="_blank" class="text-danger fs-4" title="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <!-- Twitter -->
+          <a href="https://x.com/Jonathanbanyene?s=09" target="_blank" class="text-info fs-4" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+
+      <!-- Email -->
+      <a href="mailto:djobanyene@gmail.com" class="text-danger fs-3" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+</div>
+{% endblock %}

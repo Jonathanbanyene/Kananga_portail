@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content1 %}
+
+<div class="container py-5">
+    <h1 class="text-center text-primary mb-5">Lieux à visiter à Kananga</h1>
+
+    {% comment %} Liste des lieux {% endcomment %}
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <!-- Lieu 1 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="{% static 'images/Monument.jpg' %}" class="card-img-top" alt="Monument de l'indépendance">
+                <div class="card-body">
+                    <h5 class="card-title"> Monument de l'indépendance</h5>
+                    <p class="card-text">Lieu symbolique marquant l'histoire de la RDC, situé au cœur de Kananga.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lieu 2 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="{% static 'images/placepublic.jpg' %}" class="card-img-top" alt="Place publique">
+                <div class="card-body">
+                    <h5 class="card-title">Place Publique</h5>
+                    <p class="card-text">Grand espace central pour événements, rencontres et marchés locaux.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lieu 3 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="{% static 'images/Saint Clément.jpg' %}" class="card-img-top" alt="Cathédrale Saint Clément">
+                <div class="card-body">
+                    <h5 class="card-title">Cathédrale Saint Clément</h5>
+                    <p class="card-text">Église emblématique réputée pour son architecture et son importance religieuse.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lieu 4 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="{% static 'images/marché central.jpg' %}" class="card-img-top" alt="Marché central du Kananga">
+                <div class="card-body">
+                    <h5 class="card-title">Marché Central</h5>
+                    <p class="card-text">Un endroit vivant et coloré où se mêlent produits locaux, artisanat et spécialités du Kasaï.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lieu 5 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="{% static 'images/lulua.jpg' %}" class="card-img-top" alt="Rivière Lulua">
+                <div class="card-body">
+                    <h5 class="card-title">Rivière Lulua</h5>
+                    <p class="card-text">Lieu naturel apprécié pour la détente, les promenades et les paysages paisibles.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock content1 %}

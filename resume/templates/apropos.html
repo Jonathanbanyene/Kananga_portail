@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content1 %}
+<!-- Styles spécifiques à la page -->
+<style>
+  .banner {
+    width: 100%;
+    height: 400px;
+    background-image: url("{% static 'images/aeroport de kanang.jpg' %}");
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-bottom: 40px;
+  }
+
+  .a-propos {
+    background-color: #f9f9f9;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .a-propos h1, .a-propos h2 {
+    font-weight: bold;
+  }
+
+  .a-propos h1 {
+    color: #007bff;
+  }
+
+  .a-propos h2 {
+    color: #6c757d;
+  }
+
+  .a-propos ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+  .a-propos ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+</style>
+
+<!-- Bannière en haut de page -->
+<div class="banner"></div>
+
+<!-- Contenu principal de la page -->
+<div class="container my-5 px-3 px-md-5">
+  <div class="a-propos">
+    <h1 class="mb-4 text-center">À propos de Kananga</h1>
+
+    <p class="mb-4">
+      Située au cœur du Kasaï Central, la ville de <strong>Kananga</strong> est bien plus qu’une simple capitale provinciale. 
+      C’est un centre culturel, historique et économique majeur de la région.
+    </p>
+
+    <h2 class="mt-4">Notre mission</h2>
+    <p>
+      Ce portail a pour objectif de mettre en lumière les atouts de Kananga : ses lieux à visiter, sa culture, ses traditions et ses opportunités locales.
+      Nous voulons faire découvrir au monde la richesse de cette ville au patrimoine exceptionnel.
+    </p>
+
+    <h2 class="mt-4">Pourquoi ce site ?</h2>
+    <ul>
+      <li> Des informations fiables sur les lieux emblématiques</li>
+      <li> Des options d’hébergement locales</li>
+      <li> Une plongée dans l’histoire et la culture du Kasaï Central</li>
+      <li> Des moyens faciles de contacter les responsables locaux</li>
+    </ul>
+
+    <h2 class="mt-4">Une ville, une fierté</h2>
+    <p>
+      Kananga est une ville d’espoir, de paix et de tradition. Elle est en pleine transformation, et ce site est un pas vers sa visibilité.
+    </p>
+  </div>
+</div>
+{% endblock content1 %}

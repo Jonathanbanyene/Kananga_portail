@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content1 %}
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #00070e;
+      margin: 0;
+      padding: 0;
+      color: #4d3e3e;
+    }
+
+    header {
+      background-color: #edeef0;
+      color: rgba(243, 236, 236, 0.89);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    h1, h2 {
+      color: rgb(8, 8, 8);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    p {
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Culture & Histoire de Kananga</h1>
+    <p>Un aperçu riche du passé et des traditions du cœur du Kasaï</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Origines historiques</h2>
+      <p>
+        Kananga, autrefois appelée Luluabourg, a joué un rôle fondamental dans l’histoire politique de la République Démocratique du Congo. Elle fut le siège de la rédaction de la première Constitution en 1964.
+        Le nom « Kananga » vient du mot Tshiluba signifiant « lieu de paix ».
+      </p>
+    </section>
+
+    <section>
+      <h2>Vie culturelle</h2>
+      <p>
+        Le peuple Baluba, majoritaire dans la région, préserve des traditions anciennes telles que le Kasala (chant de louange), les proverbes, les récits oraux et le Mutuashi – une danse dynamique et expressive. Cette culture est une véritable richesse transmise de génération en génération.
+      </p>
+    </section>
+
+    <section>
+      <h2>Musées et patrimoine</h2>
+      <p>
+        Le Musée National de Kananga conserve des artefacts traditionnels, objets artisanaux et archives. Bien que modeste, il constitue un symbole fort pour la préservation de l’histoire régionale.
+      </p>
+    </section>
+
+    <section>
+      <h2>Spiritualité et religion</h2>
+      <p>
+        La religion occupe une place importante dans la vie des habitants. Le sanctuaire de Malandji Makulu, dédié à Notre-Dame du Kasaï, attire chaque année des milliers de pèlerins. L’Église catholique et les communautés protestantes jouent également un rôle social majeur.
+      </p>
+    </section>
+
+    <section>
+      <h2>Institutions et mémoire collective</h2>
+      <p>
+        Des établissements comme l’Université de Kananga ou l’Athénée Royal ont marqué l’histoire intellectuelle locale. Des chercheurs et enseignants travaillent aujourd’hui à documenter les événements majeurs du Kasaï central.
+      </p>
+    </section>
+  </main>
+</body>
+
+{% endblock content1 %}
